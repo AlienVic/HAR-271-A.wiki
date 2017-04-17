@@ -1,7 +1,4 @@
-
-This template is how you should format your final project proposals. You can copy/paste this into your own Wiki page (feel free to rename the section headers if you want), but be sure to remove this line. 😊
-
-This first section should include a brief description of your project: be concise but specific. What will it be, what will it look like/be made of, what is the output format? Think of this as the abstract to a paper, or an elevator pitch. A few sentences should be about right.
+This is my final project, I want to do something different
 
 # DETAILED DESCRIPTION
 
@@ -18,5 +15,7 @@ Why do you want to make this project? Why is it exciting to you? Again, be speci
 # INSPIRATION IMAGES
 
 Find three or more images that inspire your project, and include them here. These can be artworks we looked at in class, other things you've found, historical images, even non-art things that you just think are visually or conceptually relevant to your project. Be sure to include a short description of each, and if possible, how it relates to your project.
+![image](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiX74XXg6zTAhUGyGMKHQ6mC1YQjRwIBw&url=https%3A%2F%2Fwww.w3schools.com%2Fcss%2Fcss3_images.asp&psig=AFQjCNGL3Or5t7OcROtXhFtwwXwnf83A6w&ust=1492536981869875)
+
 
 You can also link to videos and interactive projects, include a screenshot here so we can quickly see it.
