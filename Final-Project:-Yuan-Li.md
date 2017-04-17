@@ -15,6 +15,7 @@ Why do you want to make this project? Why is it exciting to you? Again, be speci
 # INSPIRATION IMAGES
 
 Find three or more images that inspire your project, and include them here. These can be artworks we looked at in class, other things you've found, historical images, even non-art things that you just think are visually or conceptually relevant to your project. Be sure to include a short description of each, and if possible, how it relates to your project.
+
 ![alien](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFiCxQG32T_2dgcdsDTbjbW3MVJShWdg0j6zXrkopGc4T9Py9b)
 
 
