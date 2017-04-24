@@ -7,7 +7,9 @@ This project is a Game by using processing.
 # TECHNICAL NEEDS
 
 Tool: Processing
+
 Language: Java
+
 I need to learn some acknowledge about video of processing. I must use some actions about mouse and keyboard.
 Describe the technical pieces needed for your project. Be specific! What tools will you use (Processing, Python, the laser-cutter)? What things will you need to learn to do this project that you don't already know? What resources do you plan to use to learn those things?
 
