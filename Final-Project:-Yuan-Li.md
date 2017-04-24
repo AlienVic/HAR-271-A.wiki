@@ -2,15 +2,18 @@ This is my final project, I want to do something different
 
 # DETAILED DESCRIPTION
 
-A more detailed description of your project goes here. Try to paint a mental picture of your piece for us. Should be 1-3 paragraphs long.
+This project is a Game by using processing. 
 
 # TECHNICAL NEEDS
 
+Tool: Processing
+Language: Java
+I need to learn some acknowledge about video of processing. I must use some actions about mouse and keyboard.
 Describe the technical pieces needed for your project. Be specific! What tools will you use (Processing, Python, the laser-cutter)? What things will you need to learn to do this project that you don't already know? What resources do you plan to use to learn those things?
 
 # WHY?
 
-Why do you want to make this project? Why is it exciting to you? Again, be specific!
+Maybe Game is a normal project, but I want to make a special game that could help people relax themselves.   
 
 # INSPIRATION IMAGES
 
