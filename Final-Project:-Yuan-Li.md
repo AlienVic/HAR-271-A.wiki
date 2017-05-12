@@ -20,8 +20,8 @@ Maybe Camera is a normal project, but I think camera effects is a very interesti
 # INSPIRATION IMAGES
 
 
+![camera effect 1](https://github.com/AlienVic/HAR-271-A/blob/master/camer_2.png)
 
-![alien](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFiCxQG32T_2dgcdsDTbjbW3MVJShWdg0j6zXrkopGc4T9Py9b)
 
 
 You can also link to videos and interactive projects, include a screenshot here so we can quickly see it.
