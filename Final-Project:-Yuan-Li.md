@@ -23,8 +23,8 @@ Maybe this is a crazy picture, but I want to do some similar camera effects like
 
 Following pictures is my project pictures: 
 Press 1:
-![camera effect 1](https://github.com/AlienVic/HAR-271-A/blob/master/camer_2.png)
+![camera effect 1](https://github.com/AlienVic/HAR-271-A/blob/master/camer_2.png) <br>
 Press Left of mouse :
-![camera effect 2](https://github.com/AlienVic/HAR-271-A/blob/master/camera_1.png)
+![camera effect 2](https://github.com/AlienVic/HAR-271-A/blob/master/camera_1.png)  <br>
 Press Left of mouse and 1:
-![camera effect 3](https://github.com/AlienVic/HAR-271-A/blob/master/camera_3.png)
+![camera effect 3](https://github.com/AlienVic/HAR-271-A/blob/master/camera_3.png)  <br>
