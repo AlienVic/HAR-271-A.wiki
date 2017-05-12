@@ -18,8 +18,8 @@ And how to deal with the pixels of camera image.
 Maybe Camera is a normal project, but I think camera effects is a very interesting thing for people. If these camera effect is used in people's phone. I think this maybe could please people.   
 
 # INSPIRATION IMAGES
-http://mobile.softpedia.com/screenshots/Camera-Effects-Android_5.jpg
-This picture is a crazy picture. But I want to be some similar effects of camera.
+![](http://mobile.softpedia.com/screenshots/Camera-Effects-Android_5.jpg)
+Maybe this is a crazy picture, but I want to do some similar camera effects like this.
 
 Following pictures is my project pictures: 
 Press 1:
