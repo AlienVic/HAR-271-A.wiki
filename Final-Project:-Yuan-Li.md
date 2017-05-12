@@ -2,19 +2,20 @@ This is my final project, I want to do something different
 
 # DETAILED DESCRIPTION
 
-This project is a Game by using processing. 
+The project what I have done is about camera effects. In this project, we could update the image of camera by press the key board and mouse. 
 
 # TECHNICAL NEEDS
 
 Tool: Processing <br>
+Library: video <br>
 Language: Java
 
-I need to learn some acknowledge about video of processing. I must use some actions about mouse and keyboard.
-Describe the technical pieces needed for your project. Be specific! What tools will you use (Processing, Python, the laser-cutter)? What things will you need to learn to do this project that you don't already know? What resources do you plan to use to learn those things?
+First, I used the processing and java language to programming and I need to learn some acknowledge about video of processing. I must use some actions about mouse and keyboard. In project, I also need to know many points about pixel. 
+And how to deal with the pixels of camera image.
 
 # WHY?
 
-Maybe Game is a normal project, but I want to make a special game that could help people relax themselves.   
+Maybe Camera is a normal project, but I think camera effects is a very interesting thing for people. If these camera effect is used in people's phone. I think this maybe could please people.   
 
 # INSPIRATION IMAGES
 
