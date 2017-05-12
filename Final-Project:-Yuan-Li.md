@@ -22,6 +22,6 @@ Maybe Camera is a normal project, but I think camera effects is a very interesti
 
 ![camera effect 1](https://github.com/AlienVic/HAR-271-A/blob/master/camer_2.png)
 
+![camera effect 2](https://github.com/AlienVic/HAR-271-A/blob/master/camera_1.png)
 
-
-You can also link to videos and interactive projects, include a screenshot here so we can quickly see it.
+![camera effect 3](https://github.com/AlienVic/HAR-271-A/blob/master/camera_3.png)
